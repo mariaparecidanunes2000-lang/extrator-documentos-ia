@@ -1,0 +1,16 @@
+[
+  {
+    "tipo": "PL",
+    "numero": "1234",
+    "ano": "2025",
+    "status": "VALIDADO",
+    "conteudo_limpo": "PROJETO DE LEI n° 1234/2025  -  Dispõe sobre normas de transparência e governança corporativa."
+  },
+  { 
+  "tipo": "Lei",
+    "numero": null,
+    "ano": "2024",
+    "status": "REQUER_REVISAO_IA",
+    "conteudo_limpo": "Texto incompleto sem número."
+  }
+]
